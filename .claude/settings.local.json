@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s \"https://query2.finance.yahoo.com/v1/finance/search?q=MicroStrategy&quotesCount=10&newsCount=0&region=US&lang=en-US\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(python3 -c ' *)",
+      "Bash(curl -s \"https://autoc.finance.yahoo.com/autoc?query=MicroStrategy&region=1&lang=en\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
